@@ -1,4 +1,4 @@
-<img width="1280" height="640" alt="Image" src="https://github.com/user-attachments/assets/8131660f-ae9d-42e0-a7b6-bf20ac929355" />
+<img width="1800" height="1200" alt="errand_crew_banner" src="https://github.com/user-attachments/assets/037a4cbf-1a6c-446a-a8d5-8418e769b6f2" />
 
 # Errand Crew - an observable six agentic AI workflow
 
